@@ -4,7 +4,7 @@
 
 This is a start of data collection
 
-'''
+```
 sudo apt install pip
-'''
+```
 
