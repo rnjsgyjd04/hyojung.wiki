@@ -211,7 +211,7 @@ Convert `Timestamp` to numeric values (invalid values become `NaN`) and remove i
 ```python
 df['Timestamp'] = pd.to_numeric(df['Timestamp'], errors='coerce')
 df = df.dropna(subset=['Timestamp'])
-
+```
 
 ### **Result**
 After applying the fix, **Timestamp-based operations** worked correctly, including:
