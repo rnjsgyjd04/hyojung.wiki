@@ -200,7 +200,8 @@ Interpretation:
 ### Compfilter
 ![](https://github.com/user-attachments/assets/a4af6471-2088-450f-a0b6-815590dbf6f7)
 
----### Which Algorithm Is the Best?
+---
+### Which Algorithm Is the Best?
 
 #### Conclusion under this experiment setting (slow-moving)
 - **Overall best baseline (most efficient): Analytic formula (Trigonometry)**
