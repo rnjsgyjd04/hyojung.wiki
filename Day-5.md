@@ -200,3 +200,17 @@ Interpretation:
 ### Compfilter
 ![](https://github.com/user-attachments/assets/a4af6471-2088-450f-a0b6-815590dbf6f7)
 
+---### Which Algorithm Is the Best?
+
+#### Conclusion under this experiment setting (slow-moving)
+- **Overall best baseline (most efficient): Analytic formula (Trigonometry)**
+  - Roll: **R² = 0.9998** (best)
+  - No training required, minimal computation, physically interpretable
+
+- **Best sensor-fusion approach: Complementary filter**
+  - Solves gyro drift while maintaining 최고 성능 on roll (**R² = 0.9998**)
+
+- **Best learned model (ML perspective)**
+  - Roll: **Polynomial (deg 3)** / **FFNN** tie with analytic (**R² = 0.9998**)
+  - However, the improvement is small and comes with additional training/tuning cost
+
