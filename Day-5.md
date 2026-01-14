@@ -23,6 +23,68 @@ Build an end-to-end pipeline that works reliably:
 
 ---
 
+Data Analysis (Python)
+Script
+
+m5imu_data_analysis.py
+
+What it does (high-level)
+
+Loads the CSV data and cleans/converts Timestamp.
+
+Saves raw 3-axis accelerometer/gyroscope time-series plots.
+
+Applies SMA smoothing (moving average).
+
+Removes gravity (DC component) using a high-pass filter.
+
+Extracts features (e.g., SMV, ZCR) using a 250 ms window.
+
+Saves plots that visualize the extracted features.
+
+Preprocessing
+1) Smoothing (Simple Moving Average)
+
+Reduces sensor noise/spikes to stabilize feature computation.
+
+Example: window = 5 samples (tens of milliseconds range)
+
+2) Gravity Removal (High-pass Filter)
+
+Removes the gravity-related DC component from acceleration to emphasize motion-driven changes.
+
+Example: Butterworth high-pass filter
+
+cutoff = 0.5 Hz
+
+order = 4
+
+Feature Extraction (Window-based)
+Window setting
+
+Computes summary features over a sliding window (e.g., 250 ms) to make events easier to observe.
+
+Features
+1) SMV (Signal Magnitude Vector)
+
+Formula
+
+SMV = sqrt(Acc_X^2 + Acc_Y^2 + Acc_Z^2)
+
+
+Window-based statistics
+
+mean / std / max
+
+Meaning
+
+Useful for observing activity intensity, variability, and impact peaks.
+
+2) ZCR (Zero Crossing Rate)
+
+Counts the number of zero-crossings (sign changes) in the gravity-removed signal within each window.
+
+Reflects activity/vibration level (faster and more frequent motion → higher ZCR).
 
 ///
 features.png
