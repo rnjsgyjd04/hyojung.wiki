@@ -52,25 +52,24 @@ Build an end-to-end pipeline that works reliably:
 
 ---
 
-## Feature Extraction (Window-based)
+## Feature Extraction
 
 ### **Window setting**
 - Computes summary features over a sliding window (e.g., **250 ms**) to make events easier to observe.
 
 
 
-///
-features.png
+
+###features.png
 <img width="629" height="520" alt="image" src="https://github.com/user-attachments/assets/fd3fde83-8475-42ba-bfcf-740855fd8a79" />
 
-gravity_removal.png
+###gravity_removal.png
 <img width="630" height="210" alt="image" src="https://github.com/user-attachments/assets/6bc64970-5938-44fe-aa95-a77f6f766c69" />
 
-raw_imu_data.png
+###raw_imu_data.png
 <img width="630" height="418" alt="image" src="https://github.com/user-attachments/assets/6a058d1b-4774-455b-b7c8-cde318c0fa54" />
 
-
-smoothed_data.png
+###smoothed_data.png
 <img width="624" height="205" alt="image" src="https://github.com/user-attachments/assets/acb52b3d-f0b5-4cec-a6db-e761255f583a" />
 
 
