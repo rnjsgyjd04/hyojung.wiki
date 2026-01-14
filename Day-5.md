@@ -1,37 +1,6 @@
 # Day 5 Activities
 
-## Data Collection
-
-
-This is my tasks
--one
--two
--three
-
-this is a ordered list
-1. one again
-2. two again.
-
-math would be
-the formula is ~~
-
-## images
-
-This is a start of data collection
-
-```
-sudo apt install pip
-```
-
-////////
-
-
-
-
-
-# IMU Project (Task1 + Task2)
-
-## Task1: Build the IMU Data Pipeline
+## 1: Build the IMU Data Pipeline
 
 ### **Goal**
 Build an end-to-end pipeline that works reliably:
@@ -54,7 +23,7 @@ Build an end-to-end pipeline that works reliably:
 
 ---
 
-## Task2: Smooth IMU Data Collection & Roll Regression
+## 2: Smooth IMU Data Collection & Roll Regression
 
 ### **Goal**
 Collect **smooth IMU data** during a *slow-moving action*, then train and compare regression models to predict **Roll**.
