@@ -145,6 +145,8 @@ After applying the fix, **Timestamp-based operations** worked correctly, includi
 ![](https://github.com/user-attachments/assets/e755507b-6809-499d-bc57-34ad5964be8a)
 
 ### MLP Regression
+<img width="793" height="392" alt="image" src="https://github.com/user-attachments/assets/f198b020-9f23-4a9d-bc3e-eacedbb8d4c4" />
+
 ![](https://github.com/user-attachments/assets/84e92f8c-451d-4217-a115-d4f83da54a5c)
 
 ### Non-linear Regression
@@ -154,9 +156,13 @@ After applying the fix, **Timestamp-based operations** worked correctly, includi
 ![](https://github.com/user-attachments/assets/237cde16-4fa4-4d61-8b04-268e5441321d)
 
 ### Decision Tree Regression
+<img width="802" height="330" alt="image" src="https://github.com/user-attachments/assets/04748fd5-8a23-451f-9281-7155a2f4d312" />
+
 ![](https://github.com/user-attachments/assets/2b81ea49-abe6-4444-8d2f-fdcbd184350a)
 
 ### Random Forest Regression
+<img width="799" height="326" alt="image" src="https://github.com/user-attachments/assets/d3c4b37d-0b49-4ac4-8b80-03e9e4e996e7" />
+
 ![](https://github.com/user-attachments/assets/9a5fd2b7-0fd0-43b4-bc02-6765f205a764)
 
 ### Compfilter
