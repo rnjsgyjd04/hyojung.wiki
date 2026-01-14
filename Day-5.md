@@ -138,6 +138,38 @@ After applying the fix, **Timestamp-based operations** worked correctly, includi
 - **R² < 0** → worse than predicting the mean  
 
 ---
+### Performance Comparison of Different Methods
+
+#### 1) Roll Results (Physics / Filtering Perspective)
+| Method | R² (Roll) |
+|---|---:|
+| Accel-only (Trigonometry) | 0.9998 |
+| Gyro-only (Integration) | 0.7501 |
+| Complementary Filter (α = 0.96) | 0.9998 |
+
+Interpretation:
+- **Gyro-only** performance drops significantly due to drift (R² = 0.7501).
+- **Complementary filtering** corrects drift and maintains top performance comparable to accel-only.
+
+#### 2) Roll Results (ML Regression Models)
+| Model | R² (Roll) |
+|---|---:|
+| Analytic (Trigonometry) | 0.9998 |
+| Linear Regression | 0.9975 |
+| Polynomial Regression (deg 3) | 0.9998 |
+| Decision Tree (max_depth = 3) | 0.9888 |
+| Random Forest (n = 100, depth = 5) | 0.9995 |
+| SVR (RBF, scaled) | 0.9997 |
+| FFNN/MLP (scaled, 64-32) | 0.9998 |
+
+Interpretation:
+- In slow-motion conditions, the **analytic baseline** already achieves near-ceiling performance (0.9998), and most models approach it.
+- **Linear regression** is lower because it approximates the nonlinear `atan2` relationship linearly.
+- **Decision tree** is lower due to step-like approximation and limited depth.
+- **RF / SVR / FFNN / Polynomial** perform very well, but do not clearly outperform the analytic baseline.
+
+
+---
 
 ## Results
 
