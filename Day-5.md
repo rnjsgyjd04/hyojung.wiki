@@ -137,16 +137,46 @@ Linear Regression
 
 MLP Regression
 
-(Add image here)
+<img width="895" height="263" alt="image" src="https://github.com/user-attachments/assets/84e92f8c-451d-4217-a115-d4f83da54a5c" />
 
-SVR Regression
+Non-linear Regression
 
-(Add image here)
+<img width="927" height="486" alt="image" src="https://github.com/user-attachments/assets/a3ed7909-b628-471d-8348-ca95421c56d5" />
+
+SVM Regression
+
+<img width="656" height="489" alt="image" src="https://github.com/user-attachments/assets/237cde16-4fa4-4d61-8b04-268e5441321d" />
 
 Decision Tree Regression
 
-(Add image here)
+<img width="923" height="456" alt="image" src="https://github.com/user-attachments/assets/2b81ea49-abe6-4444-8d2f-fdcbd184350a" />
 
 Random Forest Regression
 
-(Add image here)
+<img width="926" height="455" alt="image" src="https://github.com/user-attachments/assets/9a5fd2b7-0fd0-43b4-bc02-6765f205a764" />
+
+Compfilter
+
+<img width="926" height="492" alt="image" src="https://github.com/user-attachments/assets/a4af6471-2088-450f-a0b6-815590dbf6f7" />
+
+
+### Linear Regression
+![](https://github.com/user-attachments/assets/e755507b-6809-499d-bc57-34ad5964be8a)
+
+### MLP Regression
+![](https://github.com/user-attachments/assets/84e92f8c-451d-4217-a115-d4f83da54a5c)
+
+### Non-linear Regression
+![](https://github.com/user-attachments/assets/a3ed7909-b628-471d-8348-ca95421c56d5)
+
+### SVM Regression
+![](https://github.com/user-attachments/assets/237cde16-4fa4-4d61-8b04-268e5441321d)
+
+### Decision Tree Regression
+![](https://github.com/user-attachments/assets/2b81ea49-abe6-4444-8d2f-fdcbd184350a)
+
+### Random Forest Regression
+![](https://github.com/user-attachments/assets/9a5fd2b7-0fd0-43b4-bc02-6765f205a764)
+
+### Compfilter
+![](https://github.com/user-attachments/assets/a4af6471-2088-450f-a0b6-815590dbf6f7)
