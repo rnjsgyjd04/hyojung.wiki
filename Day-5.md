@@ -23,7 +23,7 @@ Build an end-to-end pipeline that works reliably:
 
 ---
 
-## Data Analysis (Python)
+## Data Analysis
 
 ### **Script**
 - `m5imu_data_analysis.py`
@@ -57,21 +57,6 @@ Build an end-to-end pipeline that works reliably:
 ### **Window setting**
 - Computes summary features over a sliding window (e.g., **250 ms**) to make events easier to observe.
 
-### **Features**
-
-#### **1) SMV (Signal Magnitude Vector)**
-**Formula**
-- `SMV = sqrt(Acc_X^2 + Acc_Y^2 + Acc_Z^2)`
-
-**Window-based statistics**
-- **mean / std / max**
-
-**Meaning**
-- Useful for observing **activity intensity**, **variability**, and **impact peaks**.
-
-#### **2) ZCR (Zero Crossing Rate)**
-- Counts the number of **zero-crossings** (sign changes) in the **gravity-removed** signal within each window.
-- Reflects **activity/vibration level** *(faster and more frequent motion → higher ZCR)*.
 
 
 ///
