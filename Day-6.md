@@ -1,6 +1,4 @@
-# Day 6 Activities
-
-# IMU Smooth Data Collection & Classification Benchmark  
+# Day 6 Activities (IMU Smooth Data Collection & Classification Benchmark)
 
 
 ---
