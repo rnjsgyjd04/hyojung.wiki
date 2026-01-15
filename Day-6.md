@@ -23,13 +23,7 @@ Build a reliable pipeline to collect **stable IMU data** for **slow-moving actio
 - **Recording control:** Button **A** toggles recording **ON/OFF**
 
 ### 2.2 Smoothing (Low-pass / Exponential Moving Average)
-To reduce sensor noise, an EMA-style low-pass smoothing filter was applied:
-
-\[
-x_{\text{smooth}} = \alpha x_{\text{raw}} + (1-\alpha)x_{\text{smooth(prev)}}
-\]
-
-- **ALPHA = 0.2**, chosen for stable smoothing suitable for slow motion.
+To reduce sensor noise, an EMA-style low-pass smoothing filter was applied
 
 ### 2.3 Sensor Fusion (Madgwick Filter)
 - Orientation (**roll/pitch/yaw**) computed using the **Madgwick** filter.
