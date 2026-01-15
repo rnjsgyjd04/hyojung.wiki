@@ -47,11 +47,11 @@ This enables separate CSV logs for each action recording.
 ## 3. Dataset & Feature Engineering
 
 ### 3.1 Classes (5 Actions)
-- `static`  
-- `shortdmbl`  
-- `longdmbl`  
-- `underdmbl`  
-- `rotationdmbl`
+- `m0_updown`
+- `m1_leftright_small`
+- `m2_leftright_speedup`
+- `m3_rotate_slow`
+- `m4_drinkwater`
 
 ### 3.2 Windowing (100 Hz IMU)
 (Used for **Decision Tree / Random Forest / SVM / MLP-BP**)
@@ -65,7 +65,7 @@ For each window, 5 statistical features were computed for 9 channels.
 - **Channels (9):** `ax, ay, az, gx, gy, gz, roll, pitch, yaw`
 - **Stats (5):** `mean, std, min, max, msq (mean-square energy proxy)`
 
-✅ Total features: **9 × 5 = 45 features per window**
+Total features: **9 × 5 = 45 features per window**
 
 ### 3.4 Dataset Summary
 - **Total windows:** 296  
@@ -99,19 +99,14 @@ For each window, 5 statistical features were computed for 9 channels.
 - **Log Loss:** 0.2773  
 
 ### **Confusion Matrix Insight**
-- All `static` samples were misclassified as `longdmbl`.
-- A shallow tree (depth=3) lacked enough rules to separate `static` vs `longdmbl`.
+- All `m0_updown` samples were misclassified as `m2_leftright_speedup`.
+- A shallow tree (depth=3) lacked enough rules to separate `m0_updown` vs `m2_leftright_speedup`.
 
 ### **ROC-AUC (OvR)**
 - `longdmbl`: 0.88  
 - `static`: 0.88  
 - other classes: 1.00  
-→ `static` and `longdmbl` were the most confusing pair.
-
-### **Figures**
-- `roc_auc_dt_test.png`
-- `logloss_dt_vs_depth.png`
-- `decision_tree_dt.png`
+→ `m0_updown` and `m2_leftright_speedup` were the most confusing pair.
 
 ---
 
@@ -122,7 +117,7 @@ For each window, 5 statistical features were computed for 9 channels.
 - `max_depth ∈ {None, 3, 5, 8, 12}`
 - Selected by **minimum validation log loss**
 
-✅ **Best params**
+**Best params**
 - `n_estimators = 50`, `max_depth = 5`
 - best validation log loss = **0.01286**
 
@@ -137,11 +132,6 @@ For each window, 5 statistical features were computed for 9 channels.
 - Top features were dominated by **roll/pitch/yaw statistics** (msq/min/mean),
   indicating orientation features strongly contributed to action separation.
 
-### **Figures**
-- `roc_auc_rf_test.png`
-- `logloss_rf_sweep.png`
-- `feature_importance_rf.png`
-- `one_tree_rf.png`
 
 ---
 
@@ -155,7 +145,7 @@ For each window, 5 statistical features were computed for 9 channels.
 - `gamma ∈ {"scale", 0.01, 0.1, 1}`
 - Selected by **minimum validation log loss**
 
-✅ **Best params**
+ **Best params**
 - `C = 10`, `gamma = 0.01`
 - best validation log loss = **0.0682**
 
@@ -170,10 +160,6 @@ For each window, 5 statistical features were computed for 9 channels.
 - Visualized decision regions in **2D PCA space** to illustrate separability.
 - Note: PCA is **only for visualization**; classification is done in **45-D**.
 
-### **Figures**
-- `roc_auc_svm_test.png`
-- `logloss_svm_heatmap.png`
-- `decision_regions_svm_pca_svm.png`
 
 ---
 
@@ -195,10 +181,7 @@ For each window, 5 statistical features were computed for 9 channels.
 - **Recall:** 1.00  
 - **F1-score:** 1.00  
 
-### **Figures**
-- `log_loss_curve_mlp.png`
-- `roc_auc_curve_mlp.png`
-- `architecture_visualization_mlp.png`
+
 
 ---
 
@@ -218,12 +201,6 @@ For each window, 5 statistical features were computed for 9 channels.
 - **Precision:** 1.00  
 - **Recall:** 1.00  
 - **F1-score:** 1.00  
-
-### **Figures**
-- `roc_auc_mlpBP_test.png`
-- `logloss_mlpBP_epochs.png`
-- `mlpBP_architecture_mlpBP.png`
-- `first_layer_weights_mlpBP.png`
 
 ---
 
