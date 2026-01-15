@@ -274,4 +274,11 @@ For each window, 5 statistical features were computed for 9 channels.
 
 ---
 
+## 6. Result
+
+- decision tree
+<img width="1126" height="587" alt="image" src="https://github.com/user-attachments/assets/30c95fb3-cca1-43b6-a9bd-c038a1e70e5a" />
+<img width="813" height="608" alt="image" src="https://github.com/user-attachments/assets/ef3edbec-cd0a-47d4-88af-5939437e953e" />
+<img width="809" height="603" alt="image" src="https://github.com/user-attachments/assets/d1a998d6-9a16-47da-900f-a1f1a769ab0c" />
+
 
