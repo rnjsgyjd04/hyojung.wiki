@@ -274,24 +274,4 @@ For each window, 5 statistical features were computed for 9 channels.
 
 ---
 
-## 6. Discussion
-
-### 6.1 Why Decision Tree performed worse
-The tuned tree was shallow (`max_depth=3`), so it lacked enough rule complexity to separate classes with similar statistics.  
-In this dataset, it failed to distinguish **`static` vs `longdmbl`**, reducing overall accuracy.
-
-### 6.2 Why Random Forest improved performance
-Random Forest averages decisions across many trees, reducing variance and stabilizing decision boundaries.  
-This ensemble effect eliminated the `static` vs `longdmbl` confusion observed in the single tree.
-
-### 6.3 Strength of SVM (RBF)
-The RBF kernel learns nonlinear boundaries and is effective for separating clustered classes in the extracted feature space.  
-The validation heatmap showed that a moderate gamma (`0.01`) produced the best generalization.
-
-### 6.4 Why MLP / MLP-BP achieved very high performance
-Neural networks learn nonlinear mappings and effectively combine multi-channel IMU + orientation features.  
-Orientation (roll/pitch/yaw) statistics likely played a major role in making the classes highly separable.
-
-> **Note:** Perfect test accuracy may be influenced by the dataset being relatively small and collected under similar conditions.  
-> More diverse recordings (different people, speeds, sensor positions) or cross-validation would strengthen generalization claims.
 
