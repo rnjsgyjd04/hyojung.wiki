@@ -1,34 +1,7 @@
 # Day 6 Activities
 
+# IMU Smooth Data Collection & Classification Benchmark  
 
-## Data Collection
-
-
-This is my tasks
--one
--two
--three
-
-this is a ordered list
-1. one again
-2. two again.
-
-math would be
-the formula is ~~
-
-## images
-
-This is a start of data collection
-
-```
-sudo apt install pip
-```
-
-////////
-
-# HandsOn Day 6 Report
-**Task:** IMU Smooth Data Collection & Classification Benchmark  
-**Repository:** Flow the Codes @ http://github.com/venki666/embai
 
 ---
 
@@ -276,9 +249,43 @@ For each window, 5 statistical features were computed for 9 channels.
 
 ## 6. Result
 
-- decision tree
+1. decision tree
 <img width="1126" height="587" alt="image" src="https://github.com/user-attachments/assets/30c95fb3-cca1-43b6-a9bd-c038a1e70e5a" />
+
 <img width="813" height="608" alt="image" src="https://github.com/user-attachments/assets/ef3edbec-cd0a-47d4-88af-5939437e953e" />
+
 <img width="809" height="603" alt="image" src="https://github.com/user-attachments/assets/d1a998d6-9a16-47da-900f-a1f1a769ab0c" />
 
+2. MLP
+<img width="977" height="601" alt="image" src="https://github.com/user-attachments/assets/637c4161-a732-4941-9f7a-f8b2cc3ac73d" />
+
+<img width="741" height="592" alt="image" src="https://github.com/user-attachments/assets/d8b2e7ef-d059-4b4e-adbb-e098b4a5edd5" />
+
+<img width="741" height="592" alt="image" src="https://github.com/user-attachments/assets/7e2ebcce-5bec-4b64-b3c5-3c908c07fdbe" />
+
+
+3. mlpBP
+<img width="792" height="582" alt="image" src="https://github.com/user-attachments/assets/5e0f52ea-ef50-4c9f-8a6e-6c38b18752b6" />
+
+<img width="786" height="355" alt="image" src="https://github.com/user-attachments/assets/be911794-cdbc-4fa7-b79a-f07e550957fd" />
+
+<img width="800" height="320" alt="image" src="https://github.com/user-attachments/assets/3d4c1d6d-9c41-4003-86e7-56639b154a19" />
+
+4. Randomforest
+
+<img width="795" height="592" alt="image" src="https://github.com/user-attachments/assets/d68e7b74-d161-428e-a352-6e14b93a7c65" />
+
+<img width="800" height="598" alt="image" src="https://github.com/user-attachments/assets/560311c7-c7dd-4cc7-85fa-644f13317197" />
+
+<img width="800" height="391" alt="image" src="https://github.com/user-attachments/assets/a5de18e2-dbe1-4493-9fcb-85bd31ae31e8" />
+
+<img width="737" height="359" alt="image" src="https://github.com/user-attachments/assets/fca32901-838d-48f4-840a-463006f08101" />
+
+
+5. SVM
+<img width="798" height="591" alt="image" src="https://github.com/user-attachments/assets/4926d107-9f7e-4712-bbe7-6e7616da4696" />
+
+<img width="624" height="457" alt="image" src="https://github.com/user-attachments/assets/0d84eadf-3ae9-4284-a8ea-b28c07ddad4a" />
+
+<img width="796" height="601" alt="image" src="https://github.com/user-attachments/assets/54316619-8ef3-4d91-867b-224044e786e1" />
 
