@@ -10,7 +10,7 @@ Tools
 - FileZilla (SFTP): Transfer logs/results (CSV/PNG) between RPi and PC
 
 ---
-##task1
+## task1
 
 ### 1) IMU — Explore IMU interface on RPi Zero W2
 (1) Check I2C connection (verify BMI160 is detected on I2C bus)
