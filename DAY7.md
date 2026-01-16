@@ -1,5 +1,4 @@
-# 
-##Embedded ML (IMU)
+# Day 7Embedded ML (IMU)
 
 ### 1) IMU — Explore IMU interface on RPi Zero W2
 (1) Check I2C connection (verify BMI160 is detected on I2C bus)
