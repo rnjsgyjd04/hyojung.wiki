@@ -1,6 +1,4 @@
-# Day 8 
-
-Task1 - Audio Recording on M5 & Analysis in PyCharm
+# Day 8 Task1 - Audio Recording on M5 & Analysis in PyCharm
 
 ## 1. Objective
 - Record a **song audio** on the **M5** device and analyze it in **PyCharm** using Python.
@@ -116,3 +114,97 @@ Example files used:
 - The **spectrogram** visualized how audio energy is distributed over time and frequency.
 - The **MFCC** plot extracted and visualized compact audio features (13 coefficients) commonly used for recognition tasks.
 - The **band-pass filter (800–3000 Hz)** reduced unwanted frequency components, and the effect was verified using **FFT** and **spectrogram** outputs.
+
+---
+
+# TASK 2 — AHT20 + M5Core2 → Raspberry Pi Zero W2 (Temperature & Humidity via MQTT)
+
+## 1. Objective
+- Measure **temperature (Temp)** and **humidity (Hum)** using **AHT20 + M5Core2**.
+- Publish the sensor readings using **MQTT (Pub)** to a **Raspberry Pi Zero W2** running a Mosquitto broker.
+- Subscribe on the Raspberry Pi to verify that the JSON messages are received correctly.
+
+> This task validates the full pipeline: **Sensor → Network Publish → MQTT Broker → Subscriber (RPi)**.
+
+---
+
+## 2. System Overview (Pipeline)
+1. **Raspberry Pi Zero W2** runs **Mosquitto (MQTT Broker)**  
+2. **M5Core2 (Publisher)** reads AHT20 data and publishes to an MQTT topic  
+3. **Raspberry Pi (Subscriber)** subscribes to the topic and prints the received JSON payload
+
+---
+
+## 3. Part A — MQTT Broker Setup on Raspberry Pi
+
+### Step 1) Update Raspberry Pi
+```bash
+sudo apt update
+sudo apt upgrade -y
+```
+
+### Step 2) Install Mosquitto
+sudo apt install mosquitto mosquitto-clients -y
+sudo systemctl enable mosquitto
+sudo systemctl start mosquitto
+systemctl status mosquitto
+```
+
+### Step 3) Enable Remote MQTT Access (for M5Core2 connection)
+
+Edit the Mosquitto config:
+```
+sudo nano /etc/mosquitto/mosquitto.conf
+```
+
+Append the following lines at the end:
+
+listener 1883
+allow_anonymous true
+
+
+Restart Mosquitto and verify the port:
+```
+sudo systemctl restart mosquitto
+ss -tulpn | grep 1883
+```
+
+
+## 4. Part B — Broker Test (Local Pub/Sub)
+Terminal 1 (Subscriber)
+```
+mosquitto_sub -h localhost -t lab/temphum
+```
+
+Terminal 2 (Publisher)
+```
+mosquitto_pub -h localhost -t lab/temphum -m '{"temp":25.5,"hum":60.2}'
+```
+
+Expected result:
+
+The JSON message should appear in the Subscriber terminal.
+
+## 5. Real Sensor Publish Success (M5Core2 → RPi)
+
+After running the M5Core2 publisher sketch, the Raspberry Pi subscriber terminal continuously printed incoming JSON messages.
+
+Example received payloads:
+
+{"loc":"team8","temp":26.11,"hum":49.01}
+{"loc":"master11","temp":24.21,"hum":24.67}
+{"loc":"TEAM5","temp":27.29,"hum":63.92}
+
+
+Field meanings:
+
+temp: temperature in °C
+
+hum: humidity in %
+
+loc: device/team identifier (used to distinguish publishers)
+
+Continuous output in the subscriber terminal confirms successful data flow:
+M5Core2 Publisher → Mosquitto Broker → Raspberry Pi Subscriber
+
+<img width="380" height="348" alt="image" src="https://github.com/user-attachments/assets/e62b2ba6-e802-4141-b742-a0a4905f355a" />
