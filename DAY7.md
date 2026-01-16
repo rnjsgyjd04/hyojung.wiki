@@ -39,7 +39,8 @@ Output file
 ### 3) Perform data analysis (same flow as Day 5 codes)
 python analyzebmi160.py ~/imu_logs/bmi160_20260113_150737.csv
 
-<img width="2080" height="1770" alt="image" src="https://github.com/user-attachments/assets/e52fa4d9-71c2-499c-97e8-3796b79498cb" />
+<img width="603" height="516" alt="image" src="https://github.com/user-attachments/assets/243ff74e-aace-4000-86f0-0060a33e4e2c" />
+
 
 
 Analysis outputs included
