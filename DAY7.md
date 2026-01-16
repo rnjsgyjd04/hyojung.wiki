@@ -1,12 +1,23 @@
-# Day 7Embedded ML (IMU)
+# Day 7 Embedded ML (IMU)
 
-### 1) IMU — Explore IMU interface on RPi Zero W2
+### 1) Environment & Tools
+Devices
+- Raspberry Pi Zero W2: IMU logging/analysis
+- M5Core2: Mic recording, SD storage (used in the overall session)
+
+Tools
+- PuTTY (SSH): Connect to RPi, run commands, collect logs
+- FileZilla (SFTP): Transfer logs/results (CSV/PNG) between RPi and PC
+
+---
+
+### 2) IMU — Explore IMU interface on RPi Zero W2
 (1) Check I2C connection (verify BMI160 is detected on I2C bus)
 sudo i2cdetect -y 1
 
 ---
 
-### 2) Record IMU data on RPi Zero W2
+### 3) Record IMU data on RPi Zero W2
 (1) Create a storage directory for IMU logs
 mkdir -p imu_logs
 cd ..
@@ -36,7 +47,7 @@ Output file
 
 ---
 
-### 3) Perform data analysis (same flow as Day 5 codes)
+### 4) Perform data analysis (same flow as Day 5 codes)
 python analyzebmi160.py ~/imu_logs/bmi160_20260113_150737.csv
 
 <img width="603" height="516" alt="image" src="https://github.com/user-attachments/assets/243ff74e-aace-4000-86f0-0060a33e4e2c" />
@@ -54,10 +65,10 @@ Analysis outputs included
 
 ---
 
-### 4) Output / display handling
+### 5) Output / display handling
 - Disable 'show', OR use 'xl | forwarding' to reduce excessive terminal output
 
 ---
 
-### 5) Close the virtual environment
+### 6) Close the virtual environment
 deactivate
