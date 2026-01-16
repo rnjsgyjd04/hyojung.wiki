@@ -144,6 +144,7 @@ sudo apt upgrade -y
 ```
 
 ### Step 2) Install Mosquitto
+```
 sudo apt install mosquitto mosquitto-clients -y
 sudo systemctl enable mosquitto
 sudo systemctl start mosquitto
