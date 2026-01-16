@@ -4,6 +4,8 @@
 (1) Check I2C connection (verify BMI160 is detected on I2C bus)
 sudo i2cdetect -y 1
 
+---
+
 ### 2) Record IMU data on RPi Zero W2
 (1) Create a storage directory for IMU logs
 mkdir -p imu_logs
@@ -32,6 +34,8 @@ Recording controls (keyboard-triggered)
 Output file
 - CSV is saved as: ~/imu_logs/bmi160_fusion_YYYYMMDD_HHMMSS.csv
 
+---
+
 ### 3) Perform data analysis (same flow as Day 5 codes)
 python analyzebmi160.py ~/imu_logs/bmi160_20260113_150737.csv
 
@@ -47,8 +51,12 @@ Analysis outputs included
 - Motion distribution pie chart
 - Saved plot image: *_analysis.png
 
+---
+
 ### 4) Output / display handling
 - Disable 'show', OR use 'xl | forwarding' to reduce excessive terminal output
+
+---
 
 ### 5) Close the virtual environment
 deactivate
