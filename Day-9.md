@@ -1,4 +1,4 @@
-#DAY 9 Activity
+# DAY 9 Activity
 
 ### 1. Hardware & Connection
 - Connect the **USB microphone (or USB sound card)** to the Raspberry Pi Zero 2 W using a **USB OTG adapter**.
